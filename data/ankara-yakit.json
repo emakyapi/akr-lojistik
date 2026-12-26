@@ -3,10 +3,10 @@
   "prices": {
     "benzin": 78.3,
     "motorin": 90.3,
-    "lpg": 47.91
+    "lpg": 47.95
   },
   "valid_date": "2026-12-24",
-  "updated_at": "2026-12-25T20:30:37.073052+00:00",
+  "updated_at": "2026-12-26T01:05:57.892555+00:00",
   "source": "https://guncelakaryakitfiyatlari.com/veri/iller.csv",
   "price_type": "EPDK dağıtıcı bildirimleri il ortancası"
 }
