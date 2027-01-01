@@ -1,12 +1,12 @@
 {
   "city": "Ankara",
   "prices": {
-    "benzin": 78.3,
-    "motorin": 90.3,
+    "benzin": 78.5,
+    "motorin": 85.5,
     "lpg": 47.95
   },
-  "valid_date": "2026-12-24",
-  "updated_at": "2026-12-31T21:20:55.221708+00:00",
+  "valid_date": "2027-01-01",
+  "updated_at": "2027-01-01T10:56:21.233358+00:00",
   "source": "https://guncelakaryakitfiyatlari.com/veri/iller.csv",
   "price_type": "EPDK dağıtıcı bildirimleri il ortancası"
 }
